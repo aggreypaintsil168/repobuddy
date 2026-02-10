@@ -53,3 +53,28 @@ python -m venv .venv
 
 # Install dependencies
 pip install -r requirements.txt
+
+
+
+---
+
+## 📸 Terminal Screenshots
+
+Below are real terminal screenshots showing **RepoBuddy** in action using **GitHub Copilot CLI**.
+
+### Explain a Repository
+![Explain command](screenshots/Screenshots(329))
+![Explain output](screenshots/Screenshots(330))
+
+---
+
+### Generate Windows PowerShell Run Instructions
+![How-to-run command](screenshots/Screenshots(332))
+![How-to-run command](screenshots/Screenshots(333))
+
+---
+
+### Copilot CLI Activity (Proof of Usage)
+This screenshot shows GitHub Copilot CLI actively reading directories and files during execution.
+
+![Copilot CLI activity](screenshots/Screenshots(334))
